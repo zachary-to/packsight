@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "packsight",
+	"version": "${version}",
+	"name": "Packsight",
+	"description": "Highlights the Alpha Chief that Packmaster Soul possesses during Sven Tier V.",
+	"authors": [
+		"Native"
+	],
+	"contact": {
+		"homepage": "https://discord.gg/mvmrHSEybt"
+	},
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.ignnative.packsight.PacksightClient"
+		]
+	},
+	"mixins": [
+		"packsight.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"custom": {
+		"modmenu:clientsideOnly": true
+	}
+}
